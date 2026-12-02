@@ -416,25 +416,6 @@
       "data_originale": null
     },
     {
-      "id": "2026-12-01_plesios_basic_free_ball_free_beer_basic",
-      "ivl_id": 34204,
-      "npartita": "BAS-GIR.D16",
-      "data": "2026-12-01",
-      "ora": "21:30",
-      "squadra_casa": "PLESIOS Basic",
-      "squadra_ospite": "FREE BALL FREE BEER Basic",
-      "palestra": "PALESTRA. COMUNALE.",
-      "indirizzo": "VIA PIAVE 62 VIMODRONE",
-      "lat": 45.5201299,
-      "lon": 9.2843638,
-      "risultato": null,
-      "olimpia_pb_gioca": false,
-      "olimpia_pb_casa": false,
-      "giocata": false,
-      "rinviata": false,
-      "data_originale": null
-    },
-    {
       "id": "2026-12-02_pm_sport_basic_alta_in_branda_007_basic",
       "ivl_id": 34203,
       "npartita": "BAS-GIR.D15",
@@ -891,6 +872,25 @@
       "data_originale": "2026-12-20"
     },
     {
+      "id": "2027-02-16_plesios_basic_free_ball_free_beer_basic",
+      "ivl_id": 34204,
+      "npartita": "BAS-GIR.D16",
+      "data": "2027-02-16",
+      "ora": "21:30",
+      "squadra_casa": "PLESIOS Basic",
+      "squadra_ospite": "FREE BALL FREE BEER Basic",
+      "palestra": "PALESTRA. COMUNALE.",
+      "indirizzo": "VIA PIAVE 62 VIMODRONE",
+      "lat": 45.5201299,
+      "lon": 9.2843638,
+      "risultato": null,
+      "olimpia_pb_gioca": false,
+      "olimpia_pb_casa": false,
+      "giocata": false,
+      "rinviata": true,
+      "data_originale": "2026-12-01"
+    },
+    {
       "id": "2027-02-17_gocce_di_ciclone_basic_olimpia_pb_basic",
       "ivl_id": 34227,
       "npartita": "BAS-GIR.D39",
@@ -986,5 +986,5 @@
       "data_originale": "2026-11-19"
     }
   ],
-  "ultimo_aggiornamento": "2026-11-30T20:03:07.711295+00:00"
+  "ultimo_aggiornamento": "2026-12-02T04:09:40.816648+00:00"
 }
