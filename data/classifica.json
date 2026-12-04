@@ -15,31 +15,31 @@
       "posizione": 1
     },
     {
-      "squadra": "PM SPORT Basic",
+      "squadra": "ALTA IN BRANDA 007 Basic",
       "punti": 0,
       "partite_giocate": 4,
-      "partite_vinte": 2,
-      "partite_perse": 2,
-      "set_vinti": 11,
-      "set_persi": 9,
-      "quoziente_set": 1.222,
-      "punti_vinti": 365,
-      "punti_persi": 357,
-      "quoziente_punti": 1.022,
+      "partite_vinte": 3,
+      "partite_perse": 1,
+      "set_vinti": 13,
+      "set_persi": 7,
+      "quoziente_set": 1.857,
+      "punti_vinti": 382,
+      "punti_persi": 322,
+      "quoziente_punti": 1.186,
       "posizione": 2
     },
     {
-      "squadra": "ALTA IN BRANDA 007 Basic",
+      "squadra": "PM SPORT Basic",
       "punti": 0,
-      "partite_giocate": 3,
+      "partite_giocate": 5,
       "partite_vinte": 2,
-      "partite_perse": 1,
-      "set_vinti": 10,
-      "set_persi": 5,
-      "quoziente_set": 2.0,
-      "punti_vinti": 283,
-      "punti_persi": 234,
-      "quoziente_punti": 1.209,
+      "partite_perse": 3,
+      "set_vinti": 13,
+      "set_persi": 12,
+      "quoziente_set": 1.083,
+      "punti_vinti": 453,
+      "punti_persi": 456,
+      "quoziente_punti": 0.993,
       "posizione": 3
     },
     {
@@ -100,5 +100,5 @@
     }
   ],
   "fonte": "calcolata_localmente",
-  "ultimo_aggiornamento": "2026-12-03T08:49:00.040655+00:00"
+  "ultimo_aggiornamento": "2026-12-04T07:17:49.407583+00:00"
 }
