@@ -537,10 +537,27 @@
       "indirizzo": "VIA TOMMASO PINI 1 MILANO",
       "lat": 45.4843848,
       "lon": 9.2395972,
-      "risultato": null,
+      "risultato": {
+        "set_casa": [
+          21,
+          19,
+          21,
+          21,
+          21
+        ],
+        "set_ospite": [
+          12,
+          21,
+          15,
+          14,
+          10
+        ],
+        "set_vinti_casa": 4,
+        "set_vinti_ospite": 1
+      },
       "olimpia_pb_gioca": false,
       "olimpia_pb_casa": false,
-      "giocata": false,
+      "giocata": true,
       "rinviata": false,
       "data_originale": null
     },
@@ -1020,5 +1037,5 @@
       "data_originale": "2026-11-19"
     }
   ],
-  "ultimo_aggiornamento": "2026-12-10T23:52:34.122280+00:00"
+  "ultimo_aggiornamento": "2026-12-12T00:17:55.975193+00:00"
 }

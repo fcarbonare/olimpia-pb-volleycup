@@ -1,6 +1,20 @@
 {
   "classifica": [
     {
+      "squadra": "ALTA IN BRANDA 007 Basic",
+      "punti": 0,
+      "partite_giocate": 5,
+      "partite_vinte": 4,
+      "partite_perse": 1,
+      "set_vinti": 17,
+      "set_persi": 8,
+      "quoziente_set": 2.125,
+      "punti_vinti": 485,
+      "punti_persi": 394,
+      "quoziente_punti": 1.231,
+      "posizione": 1
+    },
+    {
       "squadra": "PLESIOS Basic",
       "punti": 0,
       "partite_giocate": 4,
@@ -12,20 +26,6 @@
       "punti_vinti": 393,
       "punti_persi": 306,
       "quoziente_punti": 1.284,
-      "posizione": 1
-    },
-    {
-      "squadra": "ALTA IN BRANDA 007 Basic",
-      "punti": 0,
-      "partite_giocate": 4,
-      "partite_vinte": 3,
-      "partite_perse": 1,
-      "set_vinti": 13,
-      "set_persi": 7,
-      "quoziente_set": 1.857,
-      "punti_vinti": 382,
-      "punti_persi": 322,
-      "quoziente_punti": 1.186,
       "posizione": 2
     },
     {
@@ -73,15 +73,15 @@
     {
       "squadra": "ASDO MaaR Basic",
       "punti": 0,
-      "partite_giocate": 3,
+      "partite_giocate": 4,
       "partite_vinte": 0,
-      "partite_perse": 3,
-      "set_vinti": 3,
-      "set_persi": 12,
+      "partite_perse": 4,
+      "set_vinti": 4,
+      "set_persi": 16,
       "quoziente_set": 0.25,
-      "punti_vinti": 222,
-      "punti_persi": 305,
-      "quoziente_punti": 0.728,
+      "punti_vinti": 294,
+      "punti_persi": 408,
+      "quoziente_punti": 0.721,
       "posizione": 6
     },
     {
@@ -100,5 +100,5 @@
     }
   ],
   "fonte": "calcolata_localmente",
-  "ultimo_aggiornamento": "2026-12-10T23:52:35.278686+00:00"
+  "ultimo_aggiornamento": "2026-12-12T00:17:56.962479+00:00"
 }
