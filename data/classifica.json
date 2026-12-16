@@ -15,6 +15,20 @@
       "posizione": 1
     },
     {
+      "squadra": "PM SPORT Basic",
+      "punti": 0,
+      "partite_giocate": 6,
+      "partite_vinte": 2,
+      "partite_perse": 4,
+      "set_vinti": 15,
+      "set_persi": 15,
+      "quoziente_set": 1.0,
+      "punti_vinti": 551,
+      "punti_persi": 560,
+      "quoziente_punti": 0.984,
+      "posizione": 2
+    },
+    {
       "squadra": "PLESIOS Basic",
       "punti": 0,
       "partite_giocate": 4,
@@ -26,7 +40,7 @@
       "punti_vinti": 393,
       "punti_persi": 306,
       "quoziente_punti": 1.284,
-      "posizione": 2
+      "posizione": 3
     },
     {
       "squadra": "GOCCE DI CICLONE Basic",
@@ -40,34 +54,20 @@
       "punti_vinti": 389,
       "punti_persi": 336,
       "quoziente_punti": 1.158,
-      "posizione": 3
-    },
-    {
-      "squadra": "PM SPORT Basic",
-      "punti": 0,
-      "partite_giocate": 5,
-      "partite_vinte": 2,
-      "partite_perse": 3,
-      "set_vinti": 13,
-      "set_persi": 12,
-      "quoziente_set": 1.083,
-      "punti_vinti": 453,
-      "punti_persi": 456,
-      "quoziente_punti": 0.993,
       "posizione": 4
     },
     {
       "squadra": "FREE BALL FREE BEER Basic",
       "punti": 0,
-      "partite_giocate": 2,
-      "partite_vinte": 1,
+      "partite_giocate": 3,
+      "partite_vinte": 2,
       "partite_perse": 1,
-      "set_vinti": 7,
-      "set_persi": 3,
-      "quoziente_set": 2.333,
-      "punti_vinti": 195,
-      "punti_persi": 160,
-      "quoziente_punti": 1.219,
+      "set_vinti": 10,
+      "set_persi": 5,
+      "quoziente_set": 2.0,
+      "punti_vinti": 299,
+      "punti_persi": 258,
+      "quoziente_punti": 1.159,
       "posizione": 5
     },
     {
@@ -100,5 +100,5 @@
     }
   ],
   "fonte": "calcolata_localmente",
-  "ultimo_aggiornamento": "2026-12-15T03:21:58.406840+00:00"
+  "ultimo_aggiornamento": "2026-12-16T02:51:25.021109+00:00"
 }

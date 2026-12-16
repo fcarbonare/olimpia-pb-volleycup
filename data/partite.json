@@ -499,10 +499,27 @@
       "indirizzo": "VIA FRATELLI DI DIO 101 SESTO SAN GIOVANNI",
       "lat": null,
       "lon": null,
-      "risultato": null,
+      "risultato": {
+        "set_casa": [
+          21,
+          21,
+          18,
+          23,
+          21
+        ],
+        "set_ospite": [
+          18,
+          15,
+          21,
+          21,
+          23
+        ],
+        "set_vinti_casa": 3,
+        "set_vinti_ospite": 2
+      },
       "olimpia_pb_gioca": false,
       "olimpia_pb_casa": false,
-      "giocata": false,
+      "giocata": true,
       "rinviata": false,
       "data_originale": null
     },
@@ -1037,5 +1054,5 @@
       "data_originale": "2026-11-19"
     }
   ],
-  "ultimo_aggiornamento": "2026-12-15T03:21:57.528796+00:00"
+  "ultimo_aggiornamento": "2026-12-16T02:51:23.965411+00:00"
 }
