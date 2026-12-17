@@ -579,25 +579,6 @@
       "data_originale": null
     },
     {
-      "id": "2026-12-16_gocce_di_ciclone_basic_free_ball_free_beer_basic",
-      "ivl_id": 34210,
-      "npartita": "BAS-GIR.D22",
-      "data": "2026-12-16",
-      "ora": "21:15",
-      "squadra_casa": "GOCCE DI CICLONE Basic",
-      "squadra_ospite": "FREE BALL FREE BEER Basic",
-      "palestra": "PALESTRA BREDA PICCOLA",
-      "indirizzo": "VIA LEONARDO DA VINCI snc SESTO SAN GIOVANNI",
-      "lat": 45.541093000000004,
-      "lon": 9.2299508,
-      "risultato": null,
-      "olimpia_pb_gioca": false,
-      "olimpia_pb_casa": false,
-      "giocata": false,
-      "rinviata": false,
-      "data_originale": null
-    },
-    {
       "id": "2026-12-17_olimpia_pb_basic_alta_in_branda_007_basic",
       "ivl_id": 34211,
       "npartita": "BAS-GIR.D23",
@@ -824,6 +805,25 @@
       "giocata": false,
       "rinviata": false,
       "data_originale": null
+    },
+    {
+      "id": "2027-02-03_gocce_di_ciclone_basic_free_ball_free_beer_basic",
+      "ivl_id": 34210,
+      "npartita": "BAS-GIR.D22",
+      "data": "2027-02-03",
+      "ora": "21:15",
+      "squadra_casa": "GOCCE DI CICLONE Basic",
+      "squadra_ospite": "FREE BALL FREE BEER Basic",
+      "palestra": "PALESTRA BREDA PICCOLA",
+      "indirizzo": "VIA LEONARDO DA VINCI snc SESTO SAN GIOVANNI",
+      "lat": 45.541093000000004,
+      "lon": 9.2299508,
+      "risultato": null,
+      "olimpia_pb_gioca": false,
+      "olimpia_pb_casa": false,
+      "giocata": false,
+      "rinviata": true,
+      "data_originale": "2026-12-16"
     },
     {
       "id": "2027-02-03_pm_sport_basic_olimpia_pb_basic",
@@ -1054,5 +1054,5 @@
       "data_originale": "2026-11-19"
     }
   ],
-  "ultimo_aggiornamento": "2026-12-17T14:02:53.796214+00:00"
+  "ultimo_aggiornamento": "2026-12-17T19:36:53.973333+00:00"
 }
