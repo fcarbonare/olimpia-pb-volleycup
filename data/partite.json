@@ -590,10 +590,27 @@
       "indirizzo": "Viale Abruzzi, 9 PESCHIERA BORROMEO",
       "lat": 45.4560153,
       "lon": 9.3166758,
-      "risultato": null,
+      "risultato": {
+        "set_casa": [
+          16,
+          17,
+          13,
+          8,
+          13
+        ],
+        "set_ospite": [
+          21,
+          21,
+          21,
+          21,
+          21
+        ],
+        "set_vinti_casa": 0,
+        "set_vinti_ospite": 5
+      },
       "olimpia_pb_gioca": true,
       "olimpia_pb_casa": true,
-      "giocata": false,
+      "giocata": true,
       "rinviata": false,
       "data_originale": null
     },
@@ -1054,5 +1071,5 @@
       "data_originale": "2026-11-19"
     }
   ],
-  "ultimo_aggiornamento": "2026-12-17T19:36:53.973333+00:00"
+  "ultimo_aggiornamento": "2026-12-18T13:42:43.189406+00:00"
 }

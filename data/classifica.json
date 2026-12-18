@@ -3,15 +3,15 @@
     {
       "squadra": "ALTA IN BRANDA 007 Basic",
       "punti": 0,
-      "partite_giocate": 5,
-      "partite_vinte": 4,
+      "partite_giocate": 6,
+      "partite_vinte": 5,
       "partite_perse": 1,
-      "set_vinti": 17,
+      "set_vinti": 22,
       "set_persi": 8,
-      "quoziente_set": 2.125,
-      "punti_vinti": 485,
-      "punti_persi": 394,
-      "quoziente_punti": 1.231,
+      "quoziente_set": 2.75,
+      "punti_vinti": 590,
+      "punti_persi": 461,
+      "quoziente_punti": 1.28,
       "posizione": 1
     },
     {
@@ -87,18 +87,18 @@
     {
       "squadra": "OLIMPIA PB Basic",
       "punti": 0,
-      "partite_giocate": 4,
+      "partite_giocate": 5,
       "partite_vinte": 0,
-      "partite_perse": 4,
+      "partite_perse": 5,
       "set_vinti": 2,
-      "set_persi": 18,
-      "quoziente_set": 0.111,
-      "punti_vinti": 266,
-      "punti_persi": 415,
-      "quoziente_punti": 0.641,
+      "set_persi": 23,
+      "quoziente_set": 0.087,
+      "punti_vinti": 333,
+      "punti_persi": 520,
+      "quoziente_punti": 0.64,
       "posizione": 7
     }
   ],
   "fonte": "calcolata_localmente",
-  "ultimo_aggiornamento": "2026-12-17T19:36:55.075611+00:00"
+  "ultimo_aggiornamento": "2026-12-18T13:42:43.912499+00:00"
 }
