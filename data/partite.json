@@ -145,25 +145,6 @@
       "data_originale": null
     },
     {
-      "id": "2026-11-08_asdo_maar_basic_free_ball_free_beer_basic",
-      "ivl_id": 34193,
-      "npartita": "BAS-GIR.D05",
-      "data": "2026-11-08",
-      "ora": "21:00",
-      "squadra_casa": "ASDO MaaR Basic",
-      "squadra_ospite": "FREE BALL FREE BEER Basic",
-      "palestra": "Tensostruttura Oratorio Don Bosco",
-      "indirizzo": "Via Papa Pio XI, 36 CARUGATE",
-      "lat": 45.5538216,
-      "lon": 9.3359777,
-      "risultato": null,
-      "olimpia_pb_gioca": false,
-      "olimpia_pb_casa": false,
-      "giocata": false,
-      "rinviata": false,
-      "data_originale": null
-    },
-    {
       "id": "2026-11-12_free_ball_free_beer_basic_olimpia_pb_basic",
       "ivl_id": 34194,
       "npartita": "BAS-GIR.D06",
@@ -613,6 +594,42 @@
       "giocata": true,
       "rinviata": false,
       "data_originale": null
+    },
+    {
+      "id": "2026-12-20_asdo_maar_basic_free_ball_free_beer_basic",
+      "ivl_id": 34193,
+      "npartita": "BAS-GIR.D05",
+      "data": "2026-12-20",
+      "ora": "21:00",
+      "squadra_casa": "ASDO MaaR Basic",
+      "squadra_ospite": "FREE BALL FREE BEER Basic",
+      "palestra": "Tensostruttura Oratorio Don Bosco",
+      "indirizzo": "Via Papa Pio XI, 36 CARUGATE",
+      "lat": 45.5538216,
+      "lon": 9.3359777,
+      "risultato": {
+        "set_casa": [
+          4,
+          23,
+          15,
+          15,
+          23
+        ],
+        "set_ospite": [
+          21,
+          21,
+          21,
+          21,
+          22
+        ],
+        "set_vinti_casa": 2,
+        "set_vinti_ospite": 3
+      },
+      "olimpia_pb_gioca": false,
+      "olimpia_pb_casa": false,
+      "giocata": true,
+      "rinviata": true,
+      "data_originale": "2026-11-08"
     },
     {
       "id": "2027-01-10_asdo_maar_basic_olimpia_pb_basic",
@@ -1071,5 +1088,5 @@
       "data_originale": "2026-11-19"
     }
   ],
-  "ultimo_aggiornamento": "2026-12-21T16:43:43.641809+00:00"
+  "ultimo_aggiornamento": "2026-12-22T01:14:36.355633+00:00"
 }

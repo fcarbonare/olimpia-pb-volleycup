@@ -43,6 +43,20 @@
       "posizione": 3
     },
     {
+      "squadra": "FREE BALL FREE BEER Basic",
+      "punti": 0,
+      "partite_giocate": 4,
+      "partite_vinte": 3,
+      "partite_perse": 1,
+      "set_vinti": 13,
+      "set_persi": 7,
+      "quoziente_set": 1.857,
+      "punti_vinti": 405,
+      "punti_persi": 338,
+      "quoziente_punti": 1.198,
+      "posizione": 4
+    },
+    {
       "squadra": "GOCCE DI CICLONE Basic",
       "punti": 0,
       "partite_giocate": 4,
@@ -54,34 +68,20 @@
       "punti_vinti": 389,
       "punti_persi": 336,
       "quoziente_punti": 1.158,
-      "posizione": 4
-    },
-    {
-      "squadra": "FREE BALL FREE BEER Basic",
-      "punti": 0,
-      "partite_giocate": 3,
-      "partite_vinte": 2,
-      "partite_perse": 1,
-      "set_vinti": 10,
-      "set_persi": 5,
-      "quoziente_set": 2.0,
-      "punti_vinti": 299,
-      "punti_persi": 258,
-      "quoziente_punti": 1.159,
       "posizione": 5
     },
     {
       "squadra": "ASDO MaaR Basic",
       "punti": 0,
-      "partite_giocate": 4,
+      "partite_giocate": 5,
       "partite_vinte": 0,
-      "partite_perse": 4,
-      "set_vinti": 4,
-      "set_persi": 16,
-      "quoziente_set": 0.25,
-      "punti_vinti": 294,
-      "punti_persi": 408,
-      "quoziente_punti": 0.721,
+      "partite_perse": 5,
+      "set_vinti": 6,
+      "set_persi": 19,
+      "quoziente_set": 0.316,
+      "punti_vinti": 374,
+      "punti_persi": 514,
+      "quoziente_punti": 0.728,
       "posizione": 6
     },
     {
@@ -100,5 +100,5 @@
     }
   ],
   "fonte": "calcolata_localmente",
-  "ultimo_aggiornamento": "2026-12-21T16:43:44.806009+00:00"
+  "ultimo_aggiornamento": "2026-12-22T01:14:37.257526+00:00"
 }
